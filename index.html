@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎁 Special Gift For You ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div id="sakura-container"></div>
+
+    <!-- ================= LOADING ================= -->
+
+    <div id="loading">
+
+        <div class="loader"></div>
+
+        <h2>Loading Gift...</h2>
+
+        <p>Please Wait ❤️</p>
+
+    </div>
+
+    <!-- ================= AUDIO ================= -->
+
+    <audio id="music" loop>
+
+        <source src="music.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <!-- ================= BACKGROUND ================= -->
+
+    <div class="background"></div>
+
+    <div id="floating-hearts"></div>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            🎁 Gift
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#gallery">Gallery</a></li>
+
+                <li><a href="#message">Message</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home">
+
+        <div class="container">
+
+            <h1>
+
+                A Special Gift
+
+                <br>
+
+                For You ❤️
+
+            </h1>
+
+            <p>
+
+                hallo sayang, gmna hari ini?
+                
+                
+                semoga sehat selalu ya...aku ada hadiah nih buat kamu jangan lupa dibuka ya:)
+                
+                
+                aku bikin ini khusus lhoo buat kamu biar kamu ga marah marah mulu hehehe
+
+
+                
+
+            </p>
+<div class="gift-box" onclick="openGift()">
+
+    <div class="gift-glow"></div>
+
+    <div class="gift-light"></div>
+
+    <div class="gift-lid"></div>
+
+    <div class="gift-body"></div>
+
+</div>
+
+<div class="gift-box" onclick="openGift()">
+
+    <div class="gift-light"></div>
+
+    <div class="letter">
+        <h2>💌 Untuk Kamu</h2>
+        <p id="typing"></p>
+    </div>
+
+    <div class="gift-lid"></div>
+
+    <div class="gift-body"></div>
+
+</div>
+
+            <button class="open-btn" onclick="openGift()">
+
+                🎁 Open Gift
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= POPUP ================= -->
+
+    <div id="popup">
+
+        <div class="popup-box">
+
+            <h2>
+
+                🎉 Surprise!!
+
+            </h2>
+<div class="photo-slider">
+    <img id="slideImage" src="assets/photo1.jpe g" alt="Photo">
+</div>
+<div class="letter-header">
+    <h2>💌 Untuk Kamu my girls
+        jangan lupain yaw ini perjuangan aku yg ga tidur cuma buat ngasih ini ke kamu
+        xixixixi semoga kamu suka buhhh
+    </h2>
+    <p class="letter-date">21 Juli 2026</p>
+</div>
+            <p id="typing">
+            
+
+                Selamat datang di hadiah spesial ini my girls ❤️
+
+            </p>
+
+            <button onclick="closePopup()">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+    <!-- ================= GALLERY ================= -->
+
+    <section id="gallery">
+
+        <h2>📸 Our Memories</h2>
+
+        <div class="gallery">
+
+            <img src="assets/photo1.jpg" alt="Photo 1">
+
+            <img src="assets/photo2.jpg" alt="Photo 2">
+
+            <img src="assets/photo3.jpg" alt="Photo 3">
+
+            <img src="assets/photo4.jpg" alt="Photo 4">
+
+            <img src="assets/photo5.jpg" alt="Photo 5">
+
+            <img src="assets/photo6.jpg" alt="Photo 6">
+
+        </div>
+
+    </section>
+
+    <!-- ================= MESSAGE ================= -->
+
+    <section id="message">
+
+        <div class="message-box">
+
+            <h2>💌 A Little Message</h2>
+
+            <p id="message-text">
+
+                Terima kasih sudah membuka hadiah ini.
+
+                Semoga kita bisa terus bareng bareng ya sayangg
+
+                maaf kalo aku sering egois dan suka marah marah sama kamu
+
+                maaf buh aku gabisa ngasih sesuatu yg lebih buat kamu yg sama halnya orang orang yg kasih hadiah ke pacarnya,
+
+                akan tetapi aku buat ini khusus buat kamu hehehe.
+
+                semoga kamu suka ya sama hadiahnya heheh Don't forget to always smile and hopefully
+                we can go further forever my love.
+
+                semoga kamu inget ya sama hal yg satu ini dan semoga kamu ga lupaa
+
+
+    
+
+
+
+            
+
+            
+
+                ❤️
+
+            </p>
+
+            <button onclick="showLove()">
+
+                ❤️ Send Love
+                <!-- ================= CONTACT ================= -->
+
+    <section id="contact">
+
+        <h2>📞 Contact</h2>
+
+        <div class="contact-box">
+
+            <p>📷 Instagram : @username</p>
+
+            <p>💬 WhatsApp : 08xxxxxxxxxx</p>
+
+            <p>📧 Email : example@gmail.com</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            Made With ❤️ By You
+
+        </p>
+
+    </footer>
+
+    <!-- ================= CONFETTI ================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- ================= SCRIPT ================= -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+<!-- ================= LIGHTBOX ================= -->
+
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img id="lightbox-img" src="" alt="Photo">
+</div>
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
