@@ -1,0 +1,586 @@
+/* ===========================
+   GOOGLE FONT & RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-2;
+    background:linear-gradient(-45deg,#1e3a8a,#312e81,#7c3aed,#0f172a);
+    background-size:400% 400%;
+    animation:bgMove 15s ease infinite;
+}
+
+@keyframes bgMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+#loading{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:9999;
+}
+
+.loader{
+    width:70px;
+    height:70px;
+    border:6px solid rgba(255,255,255,.2);
+    border-top:6px solid #ff4d6d;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+    margin-bottom:20px;
+}
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ff4d6d;
+}
+
+/* ===========================
+   HOME
+=========================== */
+
+#home{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:
+    /* ===========================
+   GIFT BOX
+=========================== */
+
+.gift-box{
+    width:220px;
+    margin:auto;
+    cursor:pointer;
+    transition:.5s;
+    animation:giftFloat 2s ease-in-out infinite;
+}
+
+.gift-box img{
+    width:100%;
+}
+
+@keyframes giftFloat{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+}
+
+.gift-box:hover{
+
+transform:scale(1.08);
+
+}
+
+.gift-box.open{
+
+animation:giftOpen .8s forwards;
+
+}
+
+@keyframes giftOpen{
+
+0%{
+
+transform:scale(1) rotate(0deg);
+opacity:1;
+
+}
+
+50%{
+
+transform:scale(1.3) rotate(10deg);
+
+}
+
+100%{
+
+transform:scale(0);
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.open-btn,
+button{
+
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#ff4d6d;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.
+/* ===========================
+   GALLERY
+=========================== */
+
+#gallery{
+    padding:100px 20px;
+    text-align:center;
+}
+
+#gallery h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.4s;
+    cursor:pointer;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* ===========================
+   MESSAGE
+=========================== */
+
+#message{
+    padding:100px 20px;
+}
+
+.message-box{
+    max-width:800px;
+    margin:auto;
+    background:rgba(255,255,255,.1);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.message-box h2{
+    margin-bottom:20px;
+}
+
+.message-box p{
+    line-height:2;
+    color:#eee;
+}
+
+/* ===========================
+   COUNTDOWN
+=========================== */
+
+#countdown{
+    padding:100px 20px;
+    text-align:center 
+    .gift-box{
+    position:relative;
+    width:220px;
+    height:220px;
+    margin:auto;
+    cursor:pointer;
+}
+
+.gift-body{
+    position:absolute;
+    bottom:0;
+    width:220px;
+    height:150px;
+    background:#ff4d6d;
+    border-radius:12px;
+}
+
+.gift-lid{
+    position:absolute;
+    top:30px;
+    width:220px;
+    height:50px;
+    background:#ff758f;
+    border-radius:12px;
+    transform-origin:left center;
+    transition:1s;
+}
+
+.gift-box.open .gift-lid{
+    transform:rotate(-35deg) translateY(-30px);
+}.gift-light{
+    position:absolute;
+    width:180px;
+    height:180px;
+    left:20px;
+    top:20px;
+    border-radius:50%;
+    background:radial-gradient(circle,
+        rgba(255,255,255,.9),
+        rgba(255,255,255,0));
+    opacity:0;
+    transform:scale(.5);
+    transition:.8s;
+}
+
+.gift-box.open .gift-light{
+    opacity:1;
+    transform:scale(2);
+}
+.photo-slider{
+    width:250px;
+    height:300px;
+    margin:20px auto;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(255,255,255,.4);
+}
+
+.photo-slider img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:1s;
+}
+/* ================= LIGHTBOX ================= */
+
+.lightbox{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.9);
+
+    display:none;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:20px;
+
+    animation:zoom .4s ease;
+}
+
+@keyframes zoom{
+
+    from{
+        transform:scale(.6);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+.close{
+
+    position:absolute;
+    top:20px;
+    right:30px;
+
+    font-size:45px;
+    color:white;
+    cursor:pointer;
+
+}
+/* ================= LIGHTBOX ================= */
+
+.lightbox{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:85%;
+    border-radius:15px;
+    box-shadow:0 0 30px rgba(255,255,255,.4);
+    animation:zoom .3s ease;
+}
+
+.close-lightbox{
+    position:absolute;
+    top:20px;
+    right:35px;
+    color:#fff;
+    font-size:40px;
+    cursor:pointer;
+}
+
+@keyframes zoom{
+    from{
+        transform:scale(.7);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+// ================= LIGHTBOX =================
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const closeLightbox = document.querySelector(".close-lightbox");
+
+// Ambil semua foto di gallery
+const galleryImages = document.querySelectorAll(".gallery-grid img");
+
+// Klik foto → tampil besar
+galleryImages.forEach(img => {
+
+    img.addEventListener("click", () => {
+
+        lightbox.style.display = "flex";
+        lightboxImg.src = img.src;
+
+    });
+
+});
+
+// Klik tombol X
+closeLightbox.addEventListener("click", () => {
+
+    lightbox.style.display = "none";
+
+});
+
+// Klik area gelap
+lightbox.addEventListener("click", (e) => {
+
+    if (e.target === lightbox) {
+
+        lightbox.style.display = "none";
+
+    }
+
+});
+/* ========================= */
+/* GIFT PREMIUM */
+/* ========================= */
+
+.gift-box{
+    position:relative;
+    animation:giftFloat 3s ease-in-out infinite;
+}
+
+.gift-glow{
+    position:absolute;
+    width:220px;
+    height:220px;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    border-radius:50%;
+    background:radial-gradient(circle,
+        rgba(255,255,180,.8),
+        rgba(255,255,255,0));
+    filter:blur(25px);
+    opacity:.8;
+    animation:glowPulse 2s infinite;
+    z-index:-1;
+}
+
+@keyframes glowPulse{
+
+    0%{
+        transform:translate(-50%,-50%) scale(.8);
+        opacity:.5;
+    }
+
+    50%{
+        transform:translate(-50%,-50%) scale(1.2);
+        opacity:1;
+    }
+
+    100%{
+        transform:translate(-50%,-50%) scale(.8);
+        opacity:.5;
+    }
+
+}
+
+@keyframes giftFloat{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+/* ========================= */
+/* OPEN GIFT ANIMATION */
+/* ========================= */
+
+.gift-lid{
+    transition:all .8s ease;
+    transform-origin:center bottom;
+}
+
+.gift-box.open .gift-lid{
+    transform:translateY(-60px) rotate(-25deg);
+}
+
+.gift-light{
+    opacity:0;
+    transition:all .8s ease;
+    transform:scale(.5);
+}
+
+.gift-box.open .gift-light{
+    opacity:1;
+    transform:scale(2);
+}
+#sakura-container{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:999;
+}
+
+.sakura{
+    position:absolute;
+    top:-30px;
+    font-size:22px;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-30px) rotate(0deg);
+    }
+    to{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
